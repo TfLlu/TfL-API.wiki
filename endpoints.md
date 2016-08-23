@@ -37,5 +37,9 @@
 * `/Occupancy/CarPark` - Gets the occupancy for all car parks that have occupancy data
 * `/Occupancy/CarPark/{id}`- Gets the occupancy for a car park with a given id
 
+# StopPoint
+* `/StopPoint/{ids}` - Gets a list of StopPoints corresponding to the given list of stop ids.
+* ``
+
 # Vehicle
 * `/Vehicle/{ids}/Arrivals` - Gets the predictions for a given list of vehicle Id's.
