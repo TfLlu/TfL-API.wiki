@@ -39,6 +39,19 @@
 
 # StopPoint
 * `/StopPoint/{ids}` - Gets a list of StopPoints corresponding to the given list of stop ids.
+* `/StopPoint?lat={lat}&lon={lon}&stopTypes={stopTypes}` - Gets a list of StopPoints within by the specified criteria
+* `/StopPoint?swLat={swLat}&swLon={swLon}&neLat={neLat}&neLon={neLon}&stopTypes={stopTypes}` - Gets a list of StopPoints contained within a lat/long bounding box and filtered by the specified criteria.
+* `/StopPoint/{id}/Arrivals` - Gets the list of arrival predictions for the given stop point id
+* `/StopPoint/{id}/CanReachOnLine/{lineId}` - Gets Stopoints that are reachable from a station/line combination.
+* `/StopPoint/{ids}/Disruption` - Gets all disruptions for the specified StopPointId, plus disruptions for any child Naptan records it may have.
+* `/StopPoint/{ids}/Disruption?startDate={startDate}&endDate={endDate}` - Gets all disruptions for the specified StopPointId, plus disruptions for any child Naptan records it may have.
+* `/StopPoint/Meta/{metadataType}` - Gets metadata for methods that act upon the Stops controller. If metadataType is "categories", gets a list of all of the available stops property categories and keys, grouped by category name. If metadataType is "stoptypes", gets a list of the available types of stops. If metadataType is "modes", gets a list of the valid modes to filter stops by.
+* `/StopPoint/Mode/{modes}` - Gets a list of StopPoints filtered by the modes available at that StopPoint.
+* `/StopPoint/Mode/{modes}/Disruption` - Gets a distinct list of disrupted stop points for the given modes
+* `/StopPoint/Mode/{modes}/Disruption?startDate={startDate}&endDate={endDate}` - Gets a distinct list of disrupted stop points for given modes
+* `/StopPoint/{id}/Route` - Returns the route sections for all the lines that service the given stop point ids
+* `/StopPoint/Search/{query}` - Search StopPoints by their common name, or their 5-digit Countdown Bus Stop Code.
+* `/StopPoint/ServiceTypes?id={id}` - Gets the service types for a given stoppoint
 * ``
 
 # Vehicle
