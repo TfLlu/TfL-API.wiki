@@ -13,11 +13,12 @@ Endpoint | Description | License | Data Availability
 #####Sources
 * [JCDecaux](https://developer.jcdecaux.com)
 
-## AirQuality
+## Weather
 
 Endpoint | Description | License | Data Availability
 --- | --- | --- | ---
-`/AirQuality` | Gets air quality data feed | CC0 | **UNUSABLE - missing live data**
+`/Weather` | Gets the current weather situation | CC0 | Available
+`/Weather/AirQuality` | Gets air quality data feed | CC0 | **UNUSABLE - missing live data**
 
 ######Sources
 * [data.public.lu > Ville de Luxembourg > Environnement](https://data.public.lu/en/datasets/environnement/)
