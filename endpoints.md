@@ -26,7 +26,7 @@ Endpoint | Description | License | Data Availability
 
 Endpoint | Description | License | Data Availability
 --- | --- | --- | ---
-`/Journey/JourneyResults/{from}/to/{to}` | Perform a Journey Planner search from the parameters specified in simple types | CC0 | AVAILABLE
+`/Journey/{from}/to/{to}` | Perform a Journey Planner search from the parameters specified in simple types | CC0 | AVAILABLE
 
 ######Sources
 * [data.public.lu > Verkéiersverbond > Arrêts de transport public et départs en temps réel](https://data.public.lu/en/datasets/arrets-de-transport-public-et-departs-en-temps-reel/)
