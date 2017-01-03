@@ -27,7 +27,7 @@ Endpoint | Description / Example
 
 Endpoint | Description / Example
 --- | ---
-`/Journey/{from}/to/{to}` | Perform a Journey Planner search from the parameters specified in simple types <br /><br />https://dev.tfl.lu/dev/journeyJourney49.59744,6.14077/to/49.542,6.19942
+`/Journey/{from}/to/{to}` | Perform a Journey Planner search from the parameters specified in simple types <br /><br />https://dev.tfl.lu/dev/Journey/49.59744,6.14077/to/49.542,6.19942
 
 ## Occupancy
 Endpoint | Description
