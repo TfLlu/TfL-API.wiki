@@ -42,6 +42,6 @@ Endpoint | Description
 `/StopPoint` | Gets a list of all StopPoints. <br /><br />https://dev.tfl.lu/dev/StopPoint
 `/StopPoint/{id}` | Gets the StopPoint of the given id. <br /><br />https://dev.tfl.lu/dev/StopPoint/200901011
 `/StopPoint/Departures/{id}` | Gets departures of StopPoint of the given id. <br /><br />https://dev.tfl.lu/dev/StopPoint/Departures/200901011
-`/StopPoint/around/{lon}/{lat}/{radius}` | Gets the stop points that lie within the locus defined by the lon/lat of its centre and a radius in metres. <br /><br />https://dev.tfl.lu/dev/StopPoint/around/6.050872/49.616989/800
+`/StopPoint/around/{lon}/{lat}/{radius}` | Gets the stop points that lie within the locus defined by the lon/lat of its centre and a radius in metres. <br /><br />https://dev.tfl.lu/dev/StopPoint/around/6.133646/49.60067/100
 `/StopPoint/box/{swLon}/{swLat}/{neLon}/{neLat}` | Gets a list of stop points contained within a long/lat bounding box. <br /><br />https://dev.tfl.lu/dev/StopPoint/box/6.10/49.5/6.11/49.55
 `/StopPoint/Search/{query}` | Search StopPoints by their common name, zip, city, street name, address,... <br /><br />https://dev.tfl.lu/dev/StopPoint/search/Schoenach
