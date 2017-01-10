@@ -29,7 +29,7 @@ Endpoint | Description / Example
 --- | ---
 `/Journey/{from}/to/{to}` | Perform a Journey Planner search from the parameters specified in simple types <br /><br />https://api.tfl.lu/v1/Journey/49.59744,6.14077/to/49.542,6.19942
 
-Documentation of the /Journey endpoint: http://dev.opentripplanner.org/apidoc/1.0.0/resource_PlannerResource.html
+Documentation of the /Journey endpoint: http://dev.opentripplanner.org/apidoc/1.0.0/json_Response.html
 
 ## Occupancy
 Endpoint | Description
