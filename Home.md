@@ -15,7 +15,7 @@ Endpoint | Description / Example
 `/BikePoint/{id}` | Gets the bike point with the given id. <br /><br />https://api.tfl.lu/v1/BikePoint/velok:29
 `/BikePoint/box/{swLon}/{swLat}/{neLon}/{neLat}` | Gets a list of bike points contained within a long/lat bounding box. <br /><br />https://api.tfl.lu/v1/BikePoint/box/6.10/49.5/6.11/49.55
 `/BikePoint/around/{lon}/{lat}/{radius}` | Gets the bike points that lie within the locus defined by the lon/lat of its centre and a radius in metres. <br /><br />https://api.tfl.lu/v1/BikePoint/around/6.113204/49.61028/100000
-`/BikePoint/Search`<br />`{query}` | Search for bike stations by their name, a bike points name contains location information <br /><br />https://api.tfl.lu/v1/BikePoint/Search/Esch
+`/BikePoint/Search/{query}` | Search for bike stations by their name, a bike points name contains location information <br /><br />https://api.tfl.lu/v1/BikePoint/Search/Esch
 
 ## Weather
 
